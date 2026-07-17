@@ -1,0 +1,8 @@
+{
+        id: 40, 
+        category: "Platos Fuertes", 
+        name: "Hamburguesa Triple",
+        description: "Tres jugosas carnes de res, triple queso cheddar fundido, tocineta crujiente, lechuga, tomate y salsa especial de la casa.",
+        price: "$28.000",
+        image: "img/platosFuertes/hambuerguesaTriple.jpg" // <-- Así llamas a tu archivo local
+    },
